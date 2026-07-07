@@ -1,0 +1,23 @@
+# ============================================================
+#  Configuration Netlify — Primo Clean (site statique)
+# ============================================================
+
+[build]
+  # Pas d'étape de build : le site est en HTML/CSS/JS pur.
+  # Le dossier publié est la racine du dépôt.
+  publish = "."
+
+# ---- En-têtes de sécurité (bonnes pratiques) ----
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+# ---- Cache long pour les images (performance) ----
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

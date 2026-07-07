@@ -1,0 +1,26 @@
+# ---- Système d'exploitation ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Éditeurs / IDE ----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---- Outils locaux (Claude Code / preview) ----
+.claude/
+
+# ---- Dépendances (si ajout futur d'outils Node) ----
+node_modules/
+package-lock.json
+
+# ---- Logs & fichiers temporaires ----
+*.log
+tmp/
+.cache/
+
+# ---- Environnement ----
+.env
+.env.local
